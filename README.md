@@ -87,7 +87,7 @@ No real purchases. No payments. Just shopping for fun.
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/priteshjain16/VESPER.git
 ```
 
 ### 2. Open the project
