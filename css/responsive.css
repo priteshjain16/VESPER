@@ -1,0 +1,172 @@
+/* responsive.css — load this LAST */
+@media (max-width:1024px){
+  .wrap{padding:0 14px}
+  .grid{grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px}
+  .hero-slide{padding:26px 30px;min-height:260px;gap:22px}
+  .footer-inner{gap:28px;padding:34px 14px 26px}
+}
+@media (max-width:768px){
+  .wrap{padding:0 13px}
+  .header-inner{display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"brand actions" "search search";gap:10px 12px;padding:10px 0;width:100%}
+  .brand{grid-area:brand;min-width:0;max-width:100%}
+  .brand-name{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .header-actions{grid-area:actions;justify-self:end;margin-left:0}
+  .search{grid-area:search;width:100%;min-width:0;max-width:100%;margin:0;height:42px}
+  .search select{max-width:95px;font-size:16px}
+  .search input{font-size:16px}
+  .hbtn .lbl-txt{display:none}
+  .hbtn{padding:9px;min-width:42px}
+  .cat-nav{position:relative;top:auto}
+  .cat-btn{padding:12px 14px;font-size:12px}
+  .hero-slide{padding:24px 26px;gap:18px}
+  .hero-slide-title{font-size:clamp(20px,3.5vw,26px)}
+  .grid{grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:11px}
+  .joy-widget{gap:12px;padding:14px 16px}
+  .joy-stats{flex:1 1 100%;justify-content:space-between;gap:12px}
+  .joy-stat{text-align:left}
+  .toolbar{gap:10px}
+  .modal{padding:0;align-items:flex-end}
+  .modal-card{width:100%;max-width:100%;max-height:92dvh;border-radius:20px 20px 0 0;transform:translateY(20px);padding-bottom:env(safe-area-inset-bottom)}
+  .modal.open .modal-card{transform:none}
+  .co-head{border-radius:20px 20px 0 0;padding:14px 18px}
+  .drawer{width:100%;max-width:100%}
+  .footer-inner{grid-template-columns:1fr 1fr 1fr;gap:24px;padding:28px 13px 22px}
+  .footer-brand{grid-column:1 / -1}
+  .toolbar .sort{font-size:16px}
+}
+@media (max-width:640px){
+  .header-inner{padding:9px 0;gap:8px 10px}
+  .brand-name{font-size:16px;letter-spacing:1.8px}
+  .brand-mark{width:30px;height:30px;flex:0 0 30px}
+  .brand-mark svg{width:16px;height:16px}
+  .brand-sub{display:none}
+  .search{height:40px}
+  .search select{display:none}
+  .search input{padding:0 13px;font-size:16px}
+  .search button{padding:0 15px}
+  .search button svg{width:17px;height:17px}
+  .header-actions{gap:4px}
+  .hbtn{padding:8px;min-width:40px;min-height:40px;border-radius:8px}
+  .hbtn-svg{width:19px;height:19px}
+  .hbtn .num{position:absolute;top:-3px;right:-3px;font-size:10px;padding:1px 5px;min-width:16px;margin-left:0;box-shadow:0 2px 6px rgba(251,139,36,.4)}
+  .hero-slide{flex-direction:column;text-align:center;padding:22px 18px;gap:14px;min-height:auto}
+  .hero-slide-visual{order:-1;min-height:120px;flex:0 0 auto;width:100%}
+  .hero-slide-emoji{font-size:78px}
+  .hero-slide-content{flex:0 0 auto;width:100%}
+  .hero-slide-title{font-size:21px;max-width:100%}
+  .hero-slide-tag{margin-bottom:10px}
+  .hero-slide-price{justify-content:center;margin-bottom:14px;gap:8px}
+  .hero-slide-now{font-size:21px}
+  .hero-slide-was{font-size:12px}
+  .hero-slide-cta{width:100%;max-width:280px;padding:12px;margin:0 auto;display:block}
+  .hero-arrow{opacity:1;background:rgba(0,0,0,.32);width:36px;height:36px;min-width:36px}
+  .hero-arrow svg{width:18px;height:18px}
+  .hero-prev{left:10px}.hero-next{right:10px}
+  .hero-dots{bottom:10px}
+  .ad-strip{padding:9px 13px;font-size:11.5px;gap:9px;min-height:42px}
+  .ad-strip-cta{padding:5px 9px;font-size:10.5px;min-height:32px}
+  .quick-actions{gap:8px}
+  .qa-btn{flex:1 1 calc(50% - 4px);padding:11px 14px;font-size:12.5px;min-height:44px}
+  .joy-widget{padding:12px 14px;gap:10px}
+  .joy-info{display:flex;align-items:baseline;gap:8px;flex:0 0 auto}
+  .joy-label{margin-bottom:0;font-size:9.5px}
+  .joy-value{font-size:20px}
+  .joy-bar-wrap{flex:1 1 100%;order:3;min-width:0}
+  .joy-stats{gap:10px;flex:1 1 100%;order:2}
+  .joy-stat{flex:1;text-align:left;min-width:0}
+  .joy-stat b{font-size:15px}
+  .joy-stat span{font-size:9px;letter-spacing:.6px}
+  .toolbar{flex-wrap:nowrap;gap:8px;align-items:center}
+  .toolbar-title{min-width:0;flex:1 1 auto;max-width:58%}
+  .toolbar-title > span{font-size:13px;display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .toolbar-title small{display:none}
+  .toolbar-spacer{display:none}
+  .toolbar .sort{flex:0 0 auto;font-size:16px;padding:8px 10px;min-height:38px;max-width:50%}
+  .toolbar .count{display:none}
+  .grid{grid-template-columns:repeat(2,1fr);gap:10px}
+  .card-body{padding:10px 10px 11px;gap:4px}
+  .p-name{font-size:12.5px;min-height:32px}
+  .price{font-size:14.5px}
+  .add-btn{padding:11px 6px;font-size:12px;min-height:42px}
+  .discount-badge{font-size:10px;padding:3px 6px}
+  .wish-btn{width:34px;height:34px}
+  .ad-banner{padding:13px 14px;gap:10px;flex-wrap:wrap}
+  .ad-banner-tag{top:6px;right:10px;font-size:8px}
+  .ad-banner-visual{font-size:32px}
+  .ad-banner-text{flex:1 1 calc(100% - 46px)}
+  .ad-banner-name{font-size:13px;white-space:normal;line-height:1.3}
+  .ad-banner-meta{font-size:10.5px}
+  .ad-banner-price{font-size:16px;order:3}
+  .ad-banner-cta{width:100%;padding:10px;font-size:12px;min-height:42px;order:4}
+  .co-body{padding:16px 14px 22px}
+  .co-steps{margin-bottom:16px}
+  .pay-opt{padding:12px;min-height:62px;gap:10px}
+  .pay-opt .p-ico{width:36px;height:36px;flex:0 0 36px;font-size:16px}
+  .pay-opt .p-nm{font-size:13px}
+  .pay-opt .p-sub{font-size:10.5px}
+  .primary-btn{min-height:50px;font-size:14px;margin-top:16px}
+  .checkout-btn{min-height:50px}
+  .sum-item{font-size:12.5px;padding:8px 0}
+  .map-shell svg{max-height:170px}
+  .map-eta{padding:5px 9px;font-size:10.5px}
+  .map-eta .time{font-size:12px}
+  .skip-btn{padding:5px 9px;font-size:9.5px;min-height:32px}
+  .d-step .dot{width:22px;height:22px;font-size:10px}
+  .d-step .lbl{font-size:8.5px;letter-spacing:.5px}
+  .track-ok{width:46px;height:46px}
+  .track-ok svg{width:22px;height:22px}
+  .track-head h3{font-size:16px}
+  .drawer-body{padding:12px}
+  .ci{padding:9px;gap:9px}
+  .ci-thumb{width:46px;height:46px;flex:0 0 46px;font-size:22px}
+  .qty button{width:32px;height:32px}
+  .qty span{min-width:24px;font-size:12px}
+  .drawer-foot{padding:12px 14px calc(14px + env(safe-area-inset-bottom))}
+  .total-row b{font-size:20px}
+  .footer-inner{grid-template-columns:1fr;gap:22px;padding:26px 12px 20px}
+  .footer-brand{grid-column:auto}
+  .footer-tag{max-width:100%}
+  .footer-col h4{margin-bottom:8px}
+  .footer-col a{padding:5px 0;font-size:13px}
+  .footer-bottom{flex-direction:column;text-align:center;padding:16px 12px calc(16px + env(safe-area-inset-bottom));gap:12px}
+  .copyright{font-size:11px;text-align:center}
+  .dev-credit{justify-content:center;width:100%;max-width:280px}
+  #toasts{bottom:16px}
+  #combo{bottom:80px;font-size:22px}
+}
+@media (max-width:380px){
+  .wrap{padding:0 10px}
+  .header-inner{gap:8px}
+  .brand-name{font-size:15px;letter-spacing:1.5px}
+  .brand-mark{width:28px;height:28px;flex:0 0 28px}
+  .hbtn{padding:7px;min-width:38px;min-height:38px}
+  .hbtn-svg{width:18px;height:18px}
+  .hero-slide{padding:18px 14px}
+  .hero-slide-title{font-size:19px}
+  .hero-slide-emoji{font-size:68px}
+  .hero-slide-now{font-size:19px}
+  .grid{gap:8px}
+  .card-body{padding:9px 9px 10px}
+  .p-name{font-size:12px;min-height:30px}
+  .cat-label{font-size:8px;letter-spacing:1px}
+  .rating-pill{font-size:10px;padding:1px 5px}
+  .rating-line .revs{font-size:10px}
+  .price{font-size:13.5px}
+  .was{font-size:10px}
+  .add-btn{padding:10px 4px;font-size:11.5px;min-height:40px}
+  .discount-badge{font-size:9.5px;padding:2px 5px}
+  .wish-btn{width:32px;height:32px}
+  .joy-stat b{font-size:14px}
+  .joy-stat span{font-size:8px}
+  .pay-opt{padding:10px;gap:8px;min-height:56px}
+  .pay-opt .p-ico{width:32px;height:32px;flex:0 0 32px;font-size:14px}
+  .pay-opt .p-nm{font-size:12.5px}
+  .pay-opt .p-sub{font-size:10px}
+}
+@media (hover:none){
+  .card:hover{transform:none;box-shadow:none}
+  .hero-carousel .hero-arrow{opacity:1}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms !important;animation-iteration-count:1 !important;transition-duration:.01ms !important}
+}
